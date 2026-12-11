@@ -2,3 +2,4 @@
 print("push testi")
 print("ikki remote")
 print("git bash")
+print("ikki remote - git bash")
